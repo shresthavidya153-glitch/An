@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day, [Boyfriend's Name]!</title>
+    <style>
+        body {
+            font-family: 'Dancing Script', cursive;
+            background: linear-gradient(135deg, #ffe6e6, #ffb3ba);
+            color: #d63384;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        header, section, footer {
+            padding: 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .heart {
+            position: absolute;
+            font-size: 2em;
+            color: #ff69b4;
+            animation: float 6s infinite ease-in-out;
+            pointer-events: none;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .carousel {
+            display: flex;
+            overflow: hidden;
+            width: 100%;
+            position: relative;
+        }
+        .carousel-item {
+            min-width: 100%;
+            transition: transform 0.5s ease;
+        }
+        .carousel-controls {
+            margin-top: 10px;
+        }
+        button {
+            background: #d63384;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        button:hover {
+            background: #b02a5e;
+        }
+        .gift-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px auto;
+            max-width: 400px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .gift-card:hover {
+            transform: scale(1.05);
+        }
+        .gift-reveal {
+            display: none;
+            margin-top: 10px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #d63384;
+            border-radius: 5px;
+        }
+        @media (max-width: 600px) {
+            h1, h2 { font-size: 2em; }
+            .carousel { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div id="hearts"></div>
+    <header id="home">
+        <h1>Happy Valentine's Day, [Boyfriend's Name]!</h1>
+        <p>You mean the
